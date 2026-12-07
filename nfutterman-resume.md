@@ -14,16 +14,6 @@ As a social scientist by education, I am particularly interested in novel ways
 technology can connect people to useful knowledge.
 
 
-EDUCATION	
----------
-
-### University of California, Berkeley // Aug. 2005 - May 2009  
-
-B.A., Political Economy of Industrial Societies with departmental honors. Concentration on 
-the role of information and communication technology in development. Honors thesis:
-"Development Calling: Uganda's Village Phone as a Case Study of Information and Communication Technology for Development." 131.3 total units, 3.657 GPA, music minor.
-
-
 EXPERIENCE
 ----------
 
@@ -110,6 +100,16 @@ SKILLS
 * Excellent written and verbal communications skills; adept at conveying
   technical concepts to listeners of varying technical backgrounds
 * Strong academic writing and qualitative research background
+
+
+EDUCATION	
+---------
+
+### University of California, Berkeley // Aug. 2005 - May 2009  
+
+B.A., Political Economy of Industrial Societies with departmental honors. Concentration on 
+the role of information and communication technology in development. Honors thesis:
+"Development Calling: Uganda's Village Phone as a Case Study of Information and Communication Technology for Development." 131.3 total units, 3.657 GPA, music minor.
 
 
 VOLUNTEER EXPERIENCE AND OTHER ACTIVITIES
