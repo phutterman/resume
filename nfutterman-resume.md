@@ -21,7 +21,7 @@ EXPERIENCE
 * As SRE organization moved to domain- rather than product-specific silos, I've 
   transitioned to new team responsible for both Bitbucket and Confluence databases,
   though much of deepest work remained Bitbucket-centered.
-* Implemented DB connection and query outcome metrics in Django to enable establing
+* Implemented DB connection and query outcome metrics in Django to enable establishing
   infrastructure SLOs for the Bitbucket databases with regard to the application.
 * Management of DB infrastructure in AWS (mix of traditional RDS and Aurora) across both 
   single- and multi-tenant deployments across two internal PAAS platforms
@@ -32,20 +32,20 @@ EXPERIENCE
 * Automated RO/developer, SRE, and superuser DB access and grants based on AD groups and
   temporary passwords; owned query optimization push (including developers) to enable enforcement
   of statement timeouts across the Bitbucket DB fleet.
-* Developed a successful knowledge-sharing program to train "database champtions" across Bitbucket
-  engineering teams to promote better awareness and around DB reliability and performance by devs.
+* Developed a successful knowledge-sharing program to train "database champions" across Bitbucket
+  engineering teams to promote greater consideration of DB reliability and performance by devs.
 
 ### Atlassian - Site Reliability Engineer, Bitbucket Cloud // June 2016 - June 2024
 
 * Joined to maintain and expand a primary & DR datacenter; rapidly grew into SME on our
   then-extensive Netapp SAN (a primary/DR pair of 8-node Netapp clusters over 2PB each)
 * Responsible for capacity planning & compute growth in the DC and owned multiple major storage
-  expansions/upgrades of a.
+  expansions, upgrades, and migrations.
 * Led multiple aspects of a complete datacenter move/build (including all customer data)
   with minimal impact on a tight timeline (in 2020), and again the next year to a cloud solution.
 * Incident response and general configuration management in both physical and cloud
   infrastructure including Puppet, Terraform, and limited Ansible.
-* Experience running and deployinh containerized infrastructure on EC2 and using shared
+* Experience running and deploying containerized infrastructure on EC2 and using shared
   resources and datastores including RDS, memcached and SQS; troubleshooting Python application issues using standard tools like Signalfx, Newrelic, Splunk, and Sentry.
 * Management of extensive AWS RDS and Aurora infrastructure, including managing
   complex clusters and orchestrating major version upgrades with minimal impact.
@@ -93,7 +93,7 @@ SKILLS
 * Familiarity with the requirements of a 24x7 production environment and on-call rotation
 * Network knowledge and troubleshooting in AWS and local: understanding of VPCs, AWS subnets, load
   balancer types, exposure to DirectConnect; hardware switch and some firewall configuration.
-* Software oad balancing with Envoy, HAproxy and Nginx; web servers including Gunicorn, Apache, Jetty
+* Software load balancing with Envoy, HAproxy and Nginx; web servers including Gunicorn, Apache, Jetty
 * Hardware-related skills including general hardware monitoring/repair (myself and via remote
   hands; RAID monitoring, automation, and performance optimization; datacenter cabling, power, and
   installation best practices
@@ -115,7 +115,7 @@ the role of information and communication technology in development. Honors thes
 VOLUNTEER EXPERIENCE AND OTHER ACTIVITIES
 -----------------------------------------
 
-### Substitue instructor, aerial silks and lyra // Dec. 2024 - Present
+### Substitute instructor, aerial silks and lyra // Dec. 2024 - Present
 
  * Teach aerial (circus) skills ranging from safe basics to entirely brand new students to
    strong intermediate skills and tricks to classes of up to 12 adult students ranging from 
