@@ -45,6 +45,15 @@ EXPERIENCE
 * Installed and maintained datacenter hardware, power, and networking across two sites during a period of rapid growth, and supported the initial buildout of a disaster-recovery site.
 
 
+INDEPENDENT PROJECTS
+--------------------
+
+### Self-hosted AI Platform // 2026
+
+* Architected a three-host, on-premises AI platform: an Ubuntu compute node running a FluxCD-managed k3s cluster, a macOS Ollama inference host, and an OpenMediaVault server providing persistent NFS storage. Segmented lab, LLM, and home networks with VLANs and OPNsense firewall rules; configured Cilium CNI to advertise k3s service VIPs to OPNsense over eBGP.
+* Deployed a local RAG stack on k3s using Open WebUI and SearXNG, and enabled secure remote access via Tailscale. Tuned inference, retrieval, and host OS settings to support distinct workflows and optimize performance within hardware constraints.
+
+
 SKILLS
 ------
 
@@ -53,6 +62,7 @@ SKILLS
 * **Databases and storage:** PostgreSQL, MySQL, PgBouncer, query optimization, database migrations, NetApp SAN, NFS storage, hardware RAID
 * **Networking and observability:** CloudWatch, SignalFx, New Relic, Splunk, Sentry, Datadog; DNS/BIND, Direct Connect, Envoy, HAProxy, Nginx, Gunicorn, Apache, Jetty, Arista, Palo Alto
 * **Languages and tools:** Python, Bash, some Go and Ruby; AI-assisted development, including writing detailed and accurate specifications and guiding coding agents
+* **Personal project experience:** Kubernetes (k3s, FluxCD, Cilium); local LLM inference (Ollama); RAG (Open WebUI, SearXNG)
 
 
 EDUCATION
