@@ -48,7 +48,7 @@ EXPERIENCE
 INDEPENDENT PROJECTS
 --------------------
 
-### Self-hosted AI Platform // 2026
+### Self-Hosted AI Platform // 2026
 
 * Architected a three-host, on-premises AI platform: an Ubuntu compute node running a FluxCD-managed k3s cluster, a macOS Ollama inference host, and an OpenMediaVault server providing persistent NFS storage. Segmented lab, LLM, and home networks with VLANs and OPNsense firewall rules; configured Cilium CNI to advertise k3s service VIPs to OPNsense over eBGP.
 * Deployed a local RAG stack on k3s using Open WebUI and SearXNG, and enabled secure remote access via Tailscale. Tuned inference, retrieval, and host OS settings to support distinct workflows and optimize performance within hardware constraints.
