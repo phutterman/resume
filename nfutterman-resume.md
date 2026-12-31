@@ -60,7 +60,8 @@ SKILLS
 * **SRE and operations:** Production incident response, on-call operations, capacity planning, migrations, reliability and performance improvement, effective post-mortems, detailed and accurate documentation
 * **Cloud and infrastructure as code:** AWS (EC2, RDS, Aurora, VPC, SQS), containerized infrastructure, CI/CD (Bitbucket Pipelines), Terraform, Puppet, Cobbler
 * **Databases and storage:** PostgreSQL, MySQL, PgBouncer, query optimization, database migrations, NetApp SAN, NFS storage, hardware RAID
-* **Networking and observability:** CloudWatch, SignalFx, New Relic, Splunk, Sentry, Datadog; DNS/BIND, Direct Connect, Envoy, HAProxy, Nginx, Gunicorn, Apache, Jetty, Arista, Palo Alto
+* **Observability and monitoring:**  CloudWatch, SignalFx, New Relic, Splunk, Sentry, Datadog
+* **Networking and web servers:** DNS/BIND, VLANs, Direct Connect, Arista, Palo Alto; Envoy, HAProxy, Nginx, Gunicorn, Apache, Jetty
 * **Languages and tools:** Python, Bash, some Go and Ruby; AI-assisted development, including writing detailed and accurate specifications and guiding coding agents
 * **Personal project experience:** Kubernetes (k3s, FluxCD, Cilium); local LLM inference (Ollama); RAG (Open WebUI, SearXNG)
 
